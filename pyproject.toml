@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "like-kind-exchange-check"
+version = "0.1.0"
+description = "Recheck made-up section 1031 exchange deadlines and Form 8824 lines from local JSON."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["1031", "like-kind", "exchange", "form-8824", "deadline", "json", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+like-kind-exchange-check = "like_kind_exchange_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/like-kind-exchange-check"
+Repository = "https://github.com/bde-labs/like-kind-exchange-check"
+Issues = "https://github.com/bde-labs/like-kind-exchange-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["like_kind_exchange_check*"]
